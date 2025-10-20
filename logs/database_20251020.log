@@ -1,0 +1,44 @@
+2025-10-20 17:53:43 - database - INFO - DB_OP: CREATE | Table: tasks | ID: 1 | Details: Name: ????? ??????
+2025-10-20 17:53:43 - database - INFO - DB_OP: CREATE | Table: tasks | ID: 1 | Details: Name: ????? ??????
+2025-10-20 17:54:05 - database - INFO - DB_OP: CREATE | Table: tasks | ID: 2 | Details: Name: ?????? ??????
+2025-10-20 17:54:05 - database - INFO - DB_OP: CREATE | Table: tasks | ID: 2 | Details: Name: ?????? ??????
+2025-10-20 17:54:05 - database - INFO - DB_OP: CREATE | Table: tasks | ID: 3 | Details: Name: ???????????????? ??????
+2025-10-20 17:54:05 - database - INFO - DB_OP: CREATE | Table: tasks | ID: 3 | Details: Name: ???????????????? ??????
+2025-10-20 17:54:05 - database - INFO - DB_OP: SELECT | Table: tasks | Details: Filters: completed=None, priority=5, category=None
+2025-10-20 17:54:05 - database - INFO - DB_OP: SELECT | Table: tasks | Details: Filters: completed=None, priority=5, category=None
+2025-10-20 17:54:06 - database - INFO - DB_OP: SELECT | Table: tasks | Details: Filters: completed=None, priority=None, category=абота
+2025-10-20 17:54:06 - database - INFO - DB_OP: SELECT | Table: tasks | Details: Filters: completed=None, priority=None, category=абота
+2025-10-20 17:54:44 - database - INFO - DB_OP: SEARCH | Table: tasks | Details: Search term: задача
+2025-10-20 17:54:44 - database - INFO - DB_OP: SEARCH | Table: tasks | Details: Search term: задача
+2025-10-20 17:59:17 - database - INFO - DB_OP: CREATE | Table: tasks | ID: 1 | Details: Name: ?????? FastAPI
+2025-10-20 17:59:17 - database - INFO - DB_OP: CREATE | Table: tasks | ID: 1 | Details: Name: ?????? FastAPI
+2025-10-20 17:59:17 - database - INFO - DB_OP: CREATE | Table: tasks | ID: 2 | Details: Name: ????? ????????
+2025-10-20 17:59:17 - database - INFO - DB_OP: CREATE | Table: tasks | ID: 2 | Details: Name: ????? ????????
+2025-10-20 17:59:17 - database - INFO - DB_OP: CREATE | Table: tasks | ID: 3 | Details: Name: ???????? ??????
+2025-10-20 17:59:17 - database - INFO - DB_OP: CREATE | Table: tasks | ID: 3 | Details: Name: ???????? ??????
+2025-10-20 18:03:59 - database - INFO - DB_OP: CREATE | Table: tasks | ID: 1 | Details: Name: Изучить FastAPI
+2025-10-20 18:03:59 - database - INFO - DB_OP: CREATE | Table: tasks | ID: 1 | Details: Name: Изучить FastAPI
+2025-10-20 18:04:00 - database - INFO - DB_OP: CREATE | Table: tasks | ID: 2 | Details: Name: Изучить FastAPI
+2025-10-20 18:04:00 - database - INFO - DB_OP: CREATE | Table: tasks | ID: 2 | Details: Name: Изучить FastAPI
+2025-10-20 18:04:01 - database - INFO - DB_OP: CREATE | Table: tasks | ID: 3 | Details: Name: Изучить FastAPI
+2025-10-20 18:04:01 - database - INFO - DB_OP: CREATE | Table: tasks | ID: 3 | Details: Name: Изучить FastAPI
+2025-10-20 18:04:02 - database - INFO - DB_OP: CREATE | Table: tasks | ID: 4 | Details: Name: Изучить FastAPI
+2025-10-20 18:04:02 - database - INFO - DB_OP: CREATE | Table: tasks | ID: 4 | Details: Name: Изучить FastAPI
+2025-10-20 18:04:03 - database - INFO - DB_OP: CREATE | Table: tasks | ID: 5 | Details: Name: Изучить FastAPI
+2025-10-20 18:04:03 - database - INFO - DB_OP: CREATE | Table: tasks | ID: 5 | Details: Name: Изучить FastAPI
+2025-10-20 18:04:03 - database - INFO - DB_OP: CREATE | Table: tasks | ID: 6 | Details: Name: Изучить FastAPI
+2025-10-20 18:04:03 - database - INFO - DB_OP: CREATE | Table: tasks | ID: 6 | Details: Name: Изучить FastAPI
+2025-10-20 18:04:03 - database - INFO - DB_OP: CREATE | Table: tasks | ID: 7 | Details: Name: Изучить FastAPI
+2025-10-20 18:04:03 - database - INFO - DB_OP: CREATE | Table: tasks | ID: 7 | Details: Name: Изучить FastAPI
+2025-10-20 18:04:13 - database - INFO - DB_OP: SELECT | Table: tasks | Details: Filters: completed=False, priority=3, category=Работа
+2025-10-20 18:04:13 - database - INFO - DB_OP: SELECT | Table: tasks | Details: Filters: completed=False, priority=3, category=Работа
+2025-10-20 18:04:36 - database - INFO - DB_OP: SELECT | Table: tasks | Details: Filters: completed=True, priority=3, category=Работа
+2025-10-20 18:04:36 - database - INFO - DB_OP: SELECT | Table: tasks | Details: Filters: completed=True, priority=3, category=Работа
+2025-10-20 18:04:41 - database - INFO - DB_OP: SELECT | Table: tasks | Details: Filters: completed=None, priority=3, category=Работа
+2025-10-20 18:04:41 - database - INFO - DB_OP: SELECT | Table: tasks | Details: Filters: completed=None, priority=3, category=Работа
+2025-10-20 18:05:05 - database - INFO - DB_OP: SEARCH | Table: tasks | Details: Search term: FastAPI
+2025-10-20 18:05:05 - database - INFO - DB_OP: SEARCH | Table: tasks | Details: Search term: FastAPI
+2025-10-20 18:05:30 - database - INFO - DB_OP: DELETE | Table: tasks | ID: 1 | Details: Name: Изучить FastAPI
+2025-10-20 18:05:30 - database - INFO - DB_OP: DELETE | Table: tasks | ID: 1 | Details: Name: Изучить FastAPI
+2025-10-20 18:05:42 - database - INFO - DB_OP: SELECT | Table: tasks | ID: 2 | Details: Name: Изучить FastAPI
+2025-10-20 18:05:42 - database - INFO - DB_OP: SELECT | Table: tasks | ID: 2 | Details: Name: Изучить FastAPI

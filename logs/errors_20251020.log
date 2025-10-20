@@ -1,0 +1,485 @@
+2025-10-20 17:52:41 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:52:41 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:52:41 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:52:41 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:52:51 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:52:51 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:52:52 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:52:52 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:53:00 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:53:00 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:53:00 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:53:13 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:53:13 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:53:13 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:53:13 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:53:20 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:53:20 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:53:21 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:53:21 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:53:27 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:53:27 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:53:27 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:53:27 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:53:35 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:54:29 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:54:29 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:54:29 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:54:29 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:54:42 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:54:42 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:54:43 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:54:43 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:54:43 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:55:51 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:55:51 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:55:51 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:55:51 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:55:51 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) duplicate column name: priority
+[SQL: 
+                ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:57:54 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) near "DO": syntax error
+[SQL: 
+                -- Проверяем и добавляем priority, если не существует
+                DO $$ 
+                BEGIN
+                    IF NOT EXISTS (SELECT 1 FROM pragma_table_info('tasks') WHERE name = 'priority') THEN
+                        ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                    END IF;
+                END $$;
+                
+                -- Проверяем и добавляем category, если не существует
+                DO $$ 
+                BEGIN
+                    IF NOT EXISTS (SELECT 1 FROM pragma_table_info('tasks') WHERE name = 'category') THEN
+                        ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+                    END IF;
+                END $$;
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:57:55 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) near "DO": syntax error
+[SQL: 
+                -- Проверяем и добавляем priority, если не существует
+                DO $$ 
+                BEGIN
+                    IF NOT EXISTS (SELECT 1 FROM pragma_table_info('tasks') WHERE name = 'priority') THEN
+                        ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                    END IF;
+                END $$;
+                
+                -- Проверяем и добавляем category, если не существует
+                DO $$ 
+                BEGIN
+                    IF NOT EXISTS (SELECT 1 FROM pragma_table_info('tasks') WHERE name = 'category') THEN
+                        ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+                    END IF;
+                END $$;
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:57:55 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) near "DO": syntax error
+[SQL: 
+                -- Проверяем и добавляем priority, если не существует
+                DO $$ 
+                BEGIN
+                    IF NOT EXISTS (SELECT 1 FROM pragma_table_info('tasks') WHERE name = 'priority') THEN
+                        ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                    END IF;
+                END $$;
+                
+                -- Проверяем и добавляем category, если не существует
+                DO $$ 
+                BEGIN
+                    IF NOT EXISTS (SELECT 1 FROM pragma_table_info('tasks') WHERE name = 'category') THEN
+                        ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+                    END IF;
+                END $$;
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:57:55 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) near "DO": syntax error
+[SQL: 
+                -- Проверяем и добавляем priority, если не существует
+                DO $$ 
+                BEGIN
+                    IF NOT EXISTS (SELECT 1 FROM pragma_table_info('tasks') WHERE name = 'priority') THEN
+                        ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                    END IF;
+                END $$;
+                
+                -- Проверяем и добавляем category, если не существует
+                DO $$ 
+                BEGIN
+                    IF NOT EXISTS (SELECT 1 FROM pragma_table_info('tasks') WHERE name = 'category') THEN
+                        ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+                    END IF;
+                END $$;
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:57:55 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.OperationalError) near "DO": syntax error
+[SQL: 
+                -- Проверяем и добавляем priority, если не существует
+                DO $$ 
+                BEGIN
+                    IF NOT EXISTS (SELECT 1 FROM pragma_table_info('tasks') WHERE name = 'priority') THEN
+                        ALTER TABLE tasks ADD COLUMN priority INTEGER DEFAULT 1;
+                    END IF;
+                END $$;
+                
+                -- Проверяем и добавляем category, если не существует
+                DO $$ 
+                BEGIN
+                    IF NOT EXISTS (SELECT 1 FROM pragma_table_info('tasks') WHERE name = 'category') THEN
+                        ALTER TABLE tasks ADD COLUMN category VARCHAR(50);
+                    END IF;
+                END $$;
+            ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-20 17:58:03 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.ProgrammingError) You can only execute one statement at a time.
+[SQL: 
+                CREATE INDEX IF NOT EXISTS idx_tasks_completed ON tasks(is_completed);
+                CREATE INDEX IF NOT EXISTS idx_tasks_priority ON tasks(priority);
+                CREATE INDEX IF NOT EXISTS idx_tasks_category ON tasks(category);
+                CREATE INDEX IF NOT EXISTS idx_tasks_created_at ON tasks(created_at);
+                CREATE INDEX IF NOT EXISTS idx_tasks_name ON tasks(name);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-10-20 17:58:03 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.ProgrammingError) You can only execute one statement at a time.
+[SQL: 
+                CREATE INDEX IF NOT EXISTS idx_tasks_completed ON tasks(is_completed);
+                CREATE INDEX IF NOT EXISTS idx_tasks_priority ON tasks(priority);
+                CREATE INDEX IF NOT EXISTS idx_tasks_category ON tasks(category);
+                CREATE INDEX IF NOT EXISTS idx_tasks_created_at ON tasks(created_at);
+                CREATE INDEX IF NOT EXISTS idx_tasks_name ON tasks(name);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-10-20 17:58:03 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.ProgrammingError) You can only execute one statement at a time.
+[SQL: 
+                CREATE INDEX IF NOT EXISTS idx_tasks_completed ON tasks(is_completed);
+                CREATE INDEX IF NOT EXISTS idx_tasks_priority ON tasks(priority);
+                CREATE INDEX IF NOT EXISTS idx_tasks_category ON tasks(category);
+                CREATE INDEX IF NOT EXISTS idx_tasks_created_at ON tasks(created_at);
+                CREATE INDEX IF NOT EXISTS idx_tasks_name ON tasks(name);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-10-20 17:58:03 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.ProgrammingError) You can only execute one statement at a time.
+[SQL: 
+                CREATE INDEX IF NOT EXISTS idx_tasks_completed ON tasks(is_completed);
+                CREATE INDEX IF NOT EXISTS idx_tasks_priority ON tasks(priority);
+                CREATE INDEX IF NOT EXISTS idx_tasks_category ON tasks(category);
+                CREATE INDEX IF NOT EXISTS idx_tasks_created_at ON tasks(created_at);
+                CREATE INDEX IF NOT EXISTS idx_tasks_name ON tasks(name);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-10-20 17:59:55 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.ProgrammingError) You can only execute one statement at a time.
+[SQL: 
+                CREATE INDEX IF NOT EXISTS idx_tasks_completed ON tasks(is_completed);
+                CREATE INDEX IF NOT EXISTS idx_tasks_priority ON tasks(priority);
+                CREATE INDEX IF NOT EXISTS idx_tasks_category ON tasks(category);
+                CREATE INDEX IF NOT EXISTS idx_tasks_created_at ON tasks(created_at);
+                CREATE INDEX IF NOT EXISTS idx_tasks_name ON tasks(name);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-10-20 17:59:55 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.ProgrammingError) You can only execute one statement at a time.
+[SQL: 
+                CREATE INDEX IF NOT EXISTS idx_tasks_completed ON tasks(is_completed);
+                CREATE INDEX IF NOT EXISTS idx_tasks_priority ON tasks(priority);
+                CREATE INDEX IF NOT EXISTS idx_tasks_category ON tasks(category);
+                CREATE INDEX IF NOT EXISTS idx_tasks_created_at ON tasks(created_at);
+                CREATE INDEX IF NOT EXISTS idx_tasks_name ON tasks(name);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-10-20 17:59:55 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.ProgrammingError) You can only execute one statement at a time.
+[SQL: 
+                CREATE INDEX IF NOT EXISTS idx_tasks_completed ON tasks(is_completed);
+                CREATE INDEX IF NOT EXISTS idx_tasks_priority ON tasks(priority);
+                CREATE INDEX IF NOT EXISTS idx_tasks_category ON tasks(category);
+                CREATE INDEX IF NOT EXISTS idx_tasks_created_at ON tasks(created_at);
+                CREATE INDEX IF NOT EXISTS idx_tasks_name ON tasks(name);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-10-20 17:59:56 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.ProgrammingError) You can only execute one statement at a time.
+[SQL: 
+                CREATE INDEX IF NOT EXISTS idx_tasks_completed ON tasks(is_completed);
+                CREATE INDEX IF NOT EXISTS idx_tasks_priority ON tasks(priority);
+                CREATE INDEX IF NOT EXISTS idx_tasks_category ON tasks(category);
+                CREATE INDEX IF NOT EXISTS idx_tasks_created_at ON tasks(created_at);
+                CREATE INDEX IF NOT EXISTS idx_tasks_name ON tasks(name);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-10-20 17:59:56 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.ProgrammingError) You can only execute one statement at a time.
+[SQL: 
+                CREATE INDEX IF NOT EXISTS idx_tasks_completed ON tasks(is_completed);
+                CREATE INDEX IF NOT EXISTS idx_tasks_priority ON tasks(priority);
+                CREATE INDEX IF NOT EXISTS idx_tasks_category ON tasks(category);
+                CREATE INDEX IF NOT EXISTS idx_tasks_created_at ON tasks(created_at);
+                CREATE INDEX IF NOT EXISTS idx_tasks_name ON tasks(name);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-10-20 18:00:01 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.ProgrammingError) You can only execute one statement at a time.
+[SQL: 
+                CREATE INDEX IF NOT EXISTS idx_tasks_completed ON tasks(is_completed);
+                CREATE INDEX IF NOT EXISTS idx_tasks_priority ON tasks(priority);
+                CREATE INDEX IF NOT EXISTS idx_tasks_category ON tasks(category);
+                CREATE INDEX IF NOT EXISTS idx_tasks_created_at ON tasks(created_at);
+                CREATE INDEX IF NOT EXISTS idx_tasks_name ON tasks(name);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-10-20 18:00:01 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.ProgrammingError) You can only execute one statement at a time.
+[SQL: 
+                CREATE INDEX IF NOT EXISTS idx_tasks_completed ON tasks(is_completed);
+                CREATE INDEX IF NOT EXISTS idx_tasks_priority ON tasks(priority);
+                CREATE INDEX IF NOT EXISTS idx_tasks_category ON tasks(category);
+                CREATE INDEX IF NOT EXISTS idx_tasks_created_at ON tasks(created_at);
+                CREATE INDEX IF NOT EXISTS idx_tasks_name ON tasks(name);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-10-20 18:00:01 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.ProgrammingError) You can only execute one statement at a time.
+[SQL: 
+                CREATE INDEX IF NOT EXISTS idx_tasks_completed ON tasks(is_completed);
+                CREATE INDEX IF NOT EXISTS idx_tasks_priority ON tasks(priority);
+                CREATE INDEX IF NOT EXISTS idx_tasks_category ON tasks(category);
+                CREATE INDEX IF NOT EXISTS idx_tasks_created_at ON tasks(created_at);
+                CREATE INDEX IF NOT EXISTS idx_tasks_name ON tasks(name);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-10-20 18:00:01 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.ProgrammingError) You can only execute one statement at a time.
+[SQL: 
+                CREATE INDEX IF NOT EXISTS idx_tasks_completed ON tasks(is_completed);
+                CREATE INDEX IF NOT EXISTS idx_tasks_priority ON tasks(priority);
+                CREATE INDEX IF NOT EXISTS idx_tasks_category ON tasks(category);
+                CREATE INDEX IF NOT EXISTS idx_tasks_created_at ON tasks(created_at);
+                CREATE INDEX IF NOT EXISTS idx_tasks_name ON tasks(name);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-10-20 18:00:01 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.ProgrammingError) You can only execute one statement at a time.
+[SQL: 
+                CREATE INDEX IF NOT EXISTS idx_tasks_completed ON tasks(is_completed);
+                CREATE INDEX IF NOT EXISTS idx_tasks_priority ON tasks(priority);
+                CREATE INDEX IF NOT EXISTS idx_tasks_category ON tasks(category);
+                CREATE INDEX IF NOT EXISTS idx_tasks_created_at ON tasks(created_at);
+                CREATE INDEX IF NOT EXISTS idx_tasks_name ON tasks(name);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-10-20 18:01:07 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.ProgrammingError) You can only execute one statement at a time.
+[SQL: 
+                CREATE INDEX IF NOT EXISTS idx_tasks_completed ON tasks(is_completed);
+                CREATE INDEX IF NOT EXISTS idx_tasks_priority ON tasks(priority);
+                CREATE INDEX IF NOT EXISTS idx_tasks_category ON tasks(category);
+                CREATE INDEX IF NOT EXISTS idx_tasks_created_at ON tasks(created_at);
+                CREATE INDEX IF NOT EXISTS idx_tasks_name ON tasks(name);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-10-20 18:01:07 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.ProgrammingError) You can only execute one statement at a time.
+[SQL: 
+                CREATE INDEX IF NOT EXISTS idx_tasks_completed ON tasks(is_completed);
+                CREATE INDEX IF NOT EXISTS idx_tasks_priority ON tasks(priority);
+                CREATE INDEX IF NOT EXISTS idx_tasks_category ON tasks(category);
+                CREATE INDEX IF NOT EXISTS idx_tasks_created_at ON tasks(created_at);
+                CREATE INDEX IF NOT EXISTS idx_tasks_name ON tasks(name);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-10-20 18:01:07 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.ProgrammingError) You can only execute one statement at a time.
+[SQL: 
+                CREATE INDEX IF NOT EXISTS idx_tasks_completed ON tasks(is_completed);
+                CREATE INDEX IF NOT EXISTS idx_tasks_priority ON tasks(priority);
+                CREATE INDEX IF NOT EXISTS idx_tasks_category ON tasks(category);
+                CREATE INDEX IF NOT EXISTS idx_tasks_created_at ON tasks(created_at);
+                CREATE INDEX IF NOT EXISTS idx_tasks_name ON tasks(name);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-10-20 18:01:07 - root - ERROR - ❌ Ошибка при выполнении миграций: (sqlite3.ProgrammingError) You can only execute one statement at a time.
+[SQL: 
+                CREATE INDEX IF NOT EXISTS idx_tasks_completed ON tasks(is_completed);
+                CREATE INDEX IF NOT EXISTS idx_tasks_priority ON tasks(priority);
+                CREATE INDEX IF NOT EXISTS idx_tasks_category ON tasks(category);
+                CREATE INDEX IF NOT EXISTS idx_tasks_created_at ON tasks(created_at);
+                CREATE INDEX IF NOT EXISTS idx_tasks_name ON tasks(name);
+            ]
+(Background on this error at: https://sqlalche.me/e/20/f405)
